@@ -1,0 +1,7 @@
+node_modules/
+test-results/
+screenshots/
+videos/
+*.log
+.env
+package-lock.json

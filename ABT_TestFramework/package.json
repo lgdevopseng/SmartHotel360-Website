@@ -1,0 +1,24 @@
+{
+  "name": "abt-order-placement-tests",
+  "version": "1.0.0",
+  "description": "Action-based Testing framework for order placement automation on demo.testarchitect.com",
+  "main": "index.js",
+  "scripts": {
+    "test": "node test-runner.js",
+    "test:single": "node test-runner.js --test",
+    "test:report": "node test-runner.js --report"
+  },
+  "keywords": [
+    "ABT",
+    "Action-based Testing",
+    "TestArchitect",
+    "Automation"
+  ],
+  "author": "Test Automation Team",
+  "license": "MIT",
+  "dependencies": {
+    "playwright": "^1.40.0",
+    "chalk": "^4.1.2"
+  },
+  "devDependencies": {}
+}

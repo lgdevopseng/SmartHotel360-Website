@@ -1,0 +1,90 @@
+{
+  "users": {
+    "validUser": {
+      "username": "testuser@example.com",
+      "password": "Test@1234",
+      "email": "testuser@example.com"
+    },
+    "invalidUser": {
+      "username": "invalid@example.com",
+      "password": "wrongpassword"
+    }
+  },
+  "products": {
+    "singleItem": {
+      "name": "Sample Product",
+      "searchTerm": "laptop",
+      "quantity": 1,
+      "expectedPrice": "$999.99"
+    },
+    "multipleItems": [
+      {
+        "name": "Product 1",
+        "searchTerm": "laptop",
+        "quantity": 1
+      },
+      {
+        "name": "Product 2",
+        "searchTerm": "mouse",
+        "quantity": 2
+      },
+      {
+        "name": "Product 3",
+        "searchTerm": "keyboard",
+        "quantity": 1
+      }
+    ]
+  },
+  "shippingAddress": {
+    "firstName": "John",
+    "lastName": "Doe",
+    "address1": "123 Main Street",
+    "address2": "Apt 4B",
+    "city": "New York",
+    "state": "NY",
+    "zipCode": "10001",
+    "country": "United States",
+    "phone": "+1-555-123-4567",
+    "email": "john.doe@example.com",
+    "incomplete": {
+      "firstName": "Jane",
+      "lastName": "Smith",
+      "city": "Boston"
+    }
+  },
+  "billingAddress": {
+    "sameAsShipping": true,
+    "firstName": "John",
+    "lastName": "Doe",
+    "address1": "123 Main Street",
+    "city": "New York",
+    "state": "NY",
+    "zipCode": "10001",
+    "country": "United States"
+  },
+  "paymentInfo": {
+    "cardNumber": "4111111111111111",
+    "cardName": "John Doe",
+    "expiryDate": "12/25",
+    "cvv": "123",
+    "cardType": "Visa",
+    "invalid": {
+      "cardNumber": "1234567890123456",
+      "cardName": "Invalid User",
+      "expiryDate": "01/20",
+      "cvv": "000"
+    }
+  },
+  "shippingMethod": "Standard",
+  "expectedResults": {
+    "orderConfirmationMessage": "Thank you for your order",
+    "orderNumberPattern": "^ORD-\\d{6,}$",
+    "estimatedDelivery": "3-5 business days"
+  },
+  "testConfiguration": {
+    "waitTimeAfterAddToCart": 2000,
+    "waitTimeAfterCheckout": 3000,
+    "maxRetryAttempts": 3,
+    "screenshotOnFailure": true
+  }
+}

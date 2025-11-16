@@ -1,0 +1,13 @@
+{
+  "baseUrl": "https://demo.testarchitect.com",
+  "browser": "chromium",
+  "headless": true,
+  "timeout": 30000,
+  "screenshotOnFailure": true,
+  "videoOnFailure": false,
+  "retryAttempts": 2,
+  "testDataPath": "./test-data",
+  "resultsPath": "./test-results",
+  "actionsPath": "./actions",
+  "testModulesPath": "./test-modules"
+}
